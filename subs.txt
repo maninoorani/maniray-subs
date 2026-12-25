@@ -14,8 +14,5 @@
 ## #message=متن پیامی که هنگام ورود به کاربر نشان داده می‌شود
 ## #limit=1500         (حداکثر تعداد سرور)
 
-https://rw.veilora.net:8443/api/sub/paByGryTHJyfucQh
-https://rw.veilora.net/api/sub/6jHK5u3XQRFgp8Ls#Veilora
-https://rw.veilora.net:8443/api/sub/wHTok9vuzwSFAZta
-
-
+https://sub.sublinkconection.top/sub/djMsMzkyODQsMTc5ODIxODY4OQ.TgP0tqu88KfFYYoBRSfOqd_FbfkmhKW-iuSokOqr8kc#Subscription3
+https://staystoreco.com/sub/mani1384/bFhXdeiEfSl9ugs7YcNsbQ
